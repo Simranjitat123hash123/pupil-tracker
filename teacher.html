@@ -93,6 +93,14 @@ tr:nth-child(even){background:rgba(255,255,255,0.05);}
 
 <script>
 
+/******** FIREBASE CONFIG ********/
+/* IMPORTANT:
+   Paste your own Firebase web config here.
+   Also restrict your Firebase API key in Google Cloud Console.
+*/
+
+};
+
 firebase.initializeApp(firebaseConfig);
 const db=firebase.database();
 
@@ -371,4 +379,3 @@ document.getElementById("resetBtn").onclick=resetDatabase;
 </script>
 </body>
 </html>
-
