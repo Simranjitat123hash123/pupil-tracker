@@ -42,7 +42,7 @@ This system is developed as part of an **Intercultural Engagement Analytics** fr
 
 ### 🧑‍🏫 Teacher Dashboard
 - Live view of connected students
-- Shows minutes where dilation ≥ 25% (engaged) vs < 25% (less engaged)
+- Shows minutes where dilation ≥ 1.25% (engaged) vs < 1.25% (less engaged)
 - Auto-refresh every few seconds
 - Exportable data to Excel (XLSX)
 - Reset and refresh options for sessions
